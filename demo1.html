@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nature's Cafe & Restro | Narmadapuram</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    h1,h2,h3 { font-family: 'Playfair Display', serif; }
+    .hero-bg { background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 60%, #BFDBFE 100%); }
+    .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(59,130,246,0.12); }
+    .nav-link { transition: color 0.2s; }
+    .nav-link:hover { color: #2563EB; }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+    .fade-up { animation: fadeUp 0.7s ease forwards; }
+    .delay-1 { animation-delay: 0.1s; opacity:0; }
+    .delay-2 { animation-delay: 0.2s; opacity:0; }
+    .delay-3 { animation-delay: 0.3s; opacity:0; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-blue-50 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🌿</span>
+        <span class="font-bold text-xl" style="font-family:'Playfair Display',serif; color:#1D4ED8;">Nature's Cafe</span>
+      </div>
+      <div class="hidden md:flex gap-8 text-sm font-medium text-gray-600">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="tel:08770817214" class="bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition">Call Now</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg pt-32 pb-20 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-4 fade-up">Open 24×7 · Narmadapuram, MP</span>
+        <h1 class="text-5xl md:text-6xl font-bold leading-tight text-gray-900 mb-5 fade-up delay-1">
+          Fresh Flavors,<br/><span class="text-blue-600">Every Hour</span> of the Day
+        </h1>
+        <p class="text-lg text-gray-600 mb-8 max-w-md fade-up delay-2">Experience authentic South Indian cuisine, cozy rooms & seamless online booking — all under one roof in the heart of Narmadapuram.</p>
+        <div class="flex flex-wrap gap-4 fade-up delay-3">
+          <a href="tel:08770817214" class="bg-blue-600 text-white px-7 py-3.5 rounded-full font-semibold text-base hover:bg-blue-700 transition shadow-lg shadow-blue-200">📞 Call Now</a>
+          <a href="#contact" class="border-2 border-blue-600 text-blue-600 px-7 py-3.5 rounded-full font-semibold text-base hover:bg-blue-50 transition">Book a Table</a>
+        </div>
+        <div class="flex gap-8 mt-10 fade-up delay-3">
+          <div><p class="text-2xl font-bold text-blue-700">24×7</p><p class="text-sm text-gray-500">Always Open</p></div>
+          <div><p class="text-2xl font-bold text-blue-700">100+</p><p class="text-sm text-gray-500">Menu Items</p></div>
+          <div><p class="text-2xl font-bold text-blue-700">5★</p><p class="text-sm text-gray-500">Google Rating</p></div>
+        </div>
+      </div>
+      <div class="relative fade-up delay-2">
+        <div class="absolute -top-4 -left-4 w-72 h-72 bg-blue-100 rounded-full opacity-50 blur-3xl"></div>
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=700&q=80" alt="Nature's Cafe interior with beautiful food presentation" class="relative rounded-3xl shadow-2xl w-full object-cover h-96"/>
+        <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
+          <span class="text-3xl">🍛</span>
+          <div><p class="font-bold text-sm">South Indian Special</p><p class="text-xs text-gray-500">Chef's Today Pick</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <span class="text-blue-600 font-semibold text-sm tracking-widest uppercase">What We Offer</span>
+        <h2 class="text-4xl font-bold mt-2 text-gray-900">Our Services</h2>
+        <p class="text-gray-500 mt-3 max-w-xl mx-auto">From soulful meals to comfortable stays, we've got everything you need.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card-hover bg-blue-50 rounded-3xl overflow-hidden border border-blue-100">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="South Indian food dosa idli" class="w-full h-52 object-cover"/>
+          <div class="p-6">
+            <div class="text-3xl mb-2">🍽️</div>
+            <h3 class="text-xl font-bold mb-2">All India Cuisine</h3>
+            <p class="text-gray-600 text-sm">Savor authentic South Indian specialties — dosa, idli, vada — alongside North Indian favorites. Vegetarian-friendly menu for every palate.</p>
+          </div>
+        </div>
+        <div class="card-hover bg-blue-50 rounded-3xl overflow-hidden border border-blue-100">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Comfortable hotel room facility" class="w-full h-52 object-cover"/>
+          <div class="p-6">
+            <div class="text-3xl mb-2">🛏️</div>
+            <h3 class="text-xl font-bold mb-2">Room Facility</h3>
+            <p class="text-gray-600 text-sm">Clean, comfortable rooms for travellers and guests. Affordable stays with modern amenities and a warm, homely atmosphere.</p>
+          </div>
+        </div>
+        <div class="card-hover bg-blue-50 rounded-3xl overflow-hidden border border-blue-100">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="Online booking reservation system" class="w-full h-52 object-cover"/>
+          <div class="p-6">
+            <div class="text-3xl mb-2">📱</div>
+            <h3 class="text-xl font-bold mb-2">Online Booking</h3>
+            <p class="text-gray-600 text-sm">Reserve your table or room with ease. No wait, no hassle — just seamless bookings via WhatsApp or our contact form.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-20 px-6 bg-gradient-to-br from-blue-600 to-blue-800 text-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <h2 class="text-4xl font-bold">Why Choose Nature's Cafe?</h2>
+        <p class="text-blue-200 mt-3 max-w-xl mx-auto">We're more than a restaurant — we're a community gathering spot.</p>
+      </div>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-center hover:bg-white/20 transition">
+          <div class="text-4xl mb-3">⏰</div>
+          <h3 class="font-bold text-lg mb-1">Open 24×7</h3>
+          <p class="text-blue-200 text-sm">We never close. Hunger doesn't check the clock — neither do we.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-center hover:bg-white/20 transition">
+          <div class="text-4xl mb-3">🌿</div>
+          <h3 class="font-bold text-lg mb-1">Fresh & Natural</h3>
+          <p class="text-blue-200 text-sm">Locally sourced ingredients, cooked fresh every day with love.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-center hover:bg-white/20 transition">
+          <div class="text-4xl mb-3">💳</div>
+          <h3 class="font-bold text-lg mb-1">Easy Payments</h3>
+          <p class="text-blue-200 text-sm">Accept cards, UPI, and NFC mobile payments for your convenience.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-center hover:bg-white/20 transition">
+          <div class="text-4xl mb-3">🅿️</div>
+          <h3 class="font-bold text-lg mb-1">Free Parking</h3>
+          <p class="text-blue-200 text-sm">Spacious free parking lot. Bring the whole family with no worries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+      <div class="relative">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipOYTdQFT3bX7kP4OsSgfwHi6-g5MiM3_RIdFFIF=w408-h408-k-no" alt="Nature's Cafe Restaurant interior" class="rounded-3xl shadow-xl w-full object-cover h-96"/>
+        <div class="absolute -bottom-5 -right-5 bg-blue-600 text-white rounded-2xl p-5 shadow-xl">
+          <p class="text-3xl font-bold">24×7</p>
+          <p class="text-blue-200 text-sm">Always Here For You</p>
+        </div>
+      </div>
+      <div>
+        <span class="text-blue-600 font-semibold text-sm tracking-widest uppercase">Our Story</span>
+        <h2 class="text-4xl font-bold mt-2 mb-5 text-gray-900">A Place That Feels Like Home</h2>
+        <p class="text-gray-600 mb-4 leading-relaxed">Nature's Cafe & Restro is Narmadapuram's favorite all-day dining destination, nestled along Itarsi Road. We take pride in serving warm, freshly prepared Indian food — with special expertise in South Indian cuisine.</p>
+        <p class="text-gray-600 mb-6 leading-relaxed">Whether you're grabbing a quick bite, enjoying a romantic dinner, or settling in for an all-you-can-eat brunch, our cozy, trendy space welcomes you. Families, students, solo travellers — everyone feels at home here.</p>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex items-center gap-3 bg-blue-50 rounded-xl p-3"><span class="text-xl">🍜</span><span class="text-sm font-medium">Dine-in & Takeaway</span></div>
+          <div class="flex items-center gap-3 bg-blue-50 rounded-xl p-3"><span class="text-xl">🚚</span><span class="text-sm font-medium">Home Delivery</span></div>
+          <div class="flex items-center gap-3 bg-blue-50 rounded-xl p-3"><span class="text-xl">🌱</span><span class="text-sm font-medium">Vegetarian Options</span></div>
+          <div class="flex items-center gap-3 bg-blue-50 rounded-xl p-3"><span class="text-xl">☕</span><span class="text-sm font-medium">Great Coffee</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="py-20 px-6 bg-blue-50">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <span class="text-blue-600 font-semibold text-sm tracking-widest uppercase">Guest Reviews</span>
+        <h2 class="text-4xl font-bold mt-2 text-gray-900">What Our Guests Say</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card-hover bg-white rounded-3xl p-7 shadow-md border border-blue-100">
+          <div class="flex gap-1 mb-4 text-yellow-400">★★★★★</div>
+          <p class="text-gray-600 mb-5 italic">"Best South Indian food in Narmadapuram! The masala dosa was crispy and perfectly spiced. Love that it's open all night — we came after a late drive."</p>
+          <div class="flex items-center gap-3">
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rahul" class="w-12 h-12 rounded-full bg-blue-100" alt="Rahul Sharma"/>
+            <div><p class="font-semibold text-sm">Rahul Sharma</p><p class="text-xs text-gray-400">Traveller from Bhopal</p></div>
+          </div>
+        </div>
+        <div class="card-hover bg-white rounded-3xl p-7 shadow-md border border-blue-100">
+          <div class="flex gap-1 mb-4 text-yellow-400">★★★★★</div>
+          <p class="text-gray-600 mb-5 italic">"The rooms are neat and comfortable — great for an overnight stay. The staff is so friendly and the breakfast next morning was amazing!"</p>
+          <div class="flex items-center gap-3">
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Priya" class="w-12 h-12 rounded-full bg-blue-100" alt="Priya Verma"/>
+            <div><p class="font-semibold text-sm">Priya Verma</p><p class="text-xs text-gray-400">Local Guest</p></div>
+          </div>
+        </div>
+        <div class="card-hover bg-white rounded-3xl p-7 shadow-md border border-blue-100">
+          <div class="flex gap-1 mb-4 text-yellow-400">★★★★☆</div>
+          <p class="text-gray-600 mb-5 italic">"Ordered online — super easy and fast. Food arrived hot. Their coffee is absolutely top-notch. Will definitely visit again with family!"</p>
+          <div class="flex items-center gap-3">
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Amit" class="w-12 h-12 rounded-full bg-blue-100" alt="Amit Patel"/>
+            <div><p class="font-semibold text-sm">Amit Patel</p><p class="text-xs text-gray-400">University Student</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-4xl font-bold text-gray-900 mb-4">Ready for a Delicious Experience?</h2>
+      <p class="text-gray-500 mb-8">Call us or book your table online right now. We're open 24 hours, 7 days a week.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="tel:08770817214" class="bg-blue-600 text-white px-8 py-4 rounded-full font-semibold text-base hover:bg-blue-700 transition shadow-lg shadow-blue-200">📞 Call: 08770817214</a>
+        <a href="https://wa.me/918770817214" class="bg-green-500 text-white px-8 py-4 rounded-full font-semibold text-base hover:bg-green-600 transition shadow-lg shadow-green-200">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 px-6 bg-blue-50">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="text-4xl font-bold mb-6 text-gray-900">Find Us</h2>
+        <div class="space-y-4 mb-8">
+          <div class="flex items-start gap-4 bg-white rounded-2xl p-4 shadow-sm"><span class="text-2xl">📍</span><div><p class="font-semibold">Address</p><p class="text-sm text-gray-600">PPJP+W4F Itarsi Road, Pahadiya Rd, in front of badi, Narmadapuram, MP 461001</p></div></div>
+          <div class="flex items-center gap-4 bg-white rounded-2xl p-4 shadow-sm"><span class="text-2xl">📞</span><div><p class="font-semibold">Phone & WhatsApp</p><p class="text-sm text-gray-600">08770817214</p></div></div>
+          <div class="flex items-center gap-4 bg-white rounded-2xl p-4 shadow-sm"><span class="text-2xl">🕐</span><div><p class="font-semibold">Working Hours</p><p class="text-sm text-gray-600">Open 24 Hours, 7 Days a Week</p></div></div>
+        </div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.8!2d77.7353125!3d22.7323125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397dcf4583013619%3A0xd002f5e607987447!2sNATURE%E2%80%99S%20CAFE%20%26%20RESTRO!5e0!3m2!1sen!2sin!4v1" class="w-full h-52 rounded-2xl border-0 shadow-md" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="bg-white rounded-3xl shadow-md p-8">
+        <h3 class="text-2xl font-bold mb-6">Book a Table</h3>
+        <form class="space-y-4">
+          <input type="text" placeholder="Your Name" class="w-full border border-blue-100 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-blue-300 focus:border-blue-400 transition"/>
+          <input type="tel" placeholder="Phone Number" class="w-full border border-blue-100 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-blue-300 focus:border-blue-400 transition"/>
+          <input type="date" class="w-full border border-blue-100 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-blue-300 focus:border-blue-400 transition"/>
+          <select class="w-full border border-blue-100 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-blue-300 text-gray-600">
+            <option>Select Service</option>
+            <option>Dine-in Table Reservation</option>
+            <option>Room Booking</option>
+            <option>Catering Order</option>
+          </select>
+          <textarea rows="3" placeholder="Special requests..." class="w-full border border-blue-100 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-blue-300 focus:border-blue-400 transition resize-none"></textarea>
+          <button type="submit" class="w-full bg-blue-600 text-white py-3.5 rounded-xl font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Send Booking Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-400 py-10 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🌿</span>
+        <span class="text-white font-bold text-lg" style="font-family:'Playfair Display',serif;">Nature's Cafe & Restro</span>
+      </div>
+      <p class="text-sm text-center">PPJP+W4F, Itarsi Road, Narmadapuram, MP 461001</p>
+      <p class="text-sm">© 2025 Nature's Cafe & Restro. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

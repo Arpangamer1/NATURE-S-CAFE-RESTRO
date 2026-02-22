@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nature's Cafe & Restro | Your Neighborhood Eatery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    body { font-family: 'Nunito', sans-serif; background: #FFFBF4; color: #2d1b00; }
+    h1,h2 { font-family: 'Fredoka One', cursive; }
+    .orange { color: #EA580C; }
+    .bg-warm { background: #FFF7ED; }
+    .card-warm { background: #fff; border: 2px solid #FED7AA; transition: transform 0.3s, box-shadow 0.3s; }
+    .card-warm:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(234,88,12,0.14); }
+    .badge { background: #FEF3C7; color: #B45309; font-size:0.7rem; font-weight:700; padding: 3px 10px; border-radius:20px; letter-spacing:0.05em; }
+    .btn-primary { background: linear-gradient(135deg, #EA580C, #F97316); color:white; transition: transform 0.2s, box-shadow 0.2s; }
+    .btn-primary:hover { transform:scale(1.03); box-shadow: 0 8px 24px rgba(234,88,12,0.35); }
+    .btn-secondary { background:#FEF3C7; color:#B45309; border:2px solid #FDE68A; transition: background 0.2s; }
+    .btn-secondary:hover { background:#FDE68A; }
+    .zigzag { background: linear-gradient(135deg, #FFF7ED 25%, transparent 25%) -20px 0, linear-gradient(225deg, #FFF7ED 25%, transparent 25%) -20px 0, linear-gradient(315deg, #FFF7ED 25%, transparent 25%), linear-gradient(45deg, #FFF7ED 25%, transparent 25%); background-size: 40px 40px; background-color: #FEF3C7; }
+    .sticker { background:#fff; border:3px solid #FDBA74; border-radius:20px; padding:12px 18px; box-shadow: 4px 4px 0 #FDBA74; }
+    @keyframes wobble { 0%,100% { transform:rotate(-2deg); } 50% { transform:rotate(2deg); } }
+    .wobble { animation: wobble 3s ease-in-out infinite; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+    .fu { animation: fadeUp 0.6s ease forwards; }
+    .d1{animation-delay:0.1s;opacity:0} .d2{animation-delay:0.2s;opacity:0} .d3{animation-delay:0.3s;opacity:0}
+    input,textarea,select { border:2px solid #FED7AA !important; background:#FFFBF4 !important; }
+    input:focus,textarea:focus,select:focus { border-color:#EA580C !important; outline:none; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b-2 border-orange-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 rounded-full bg-orange-500 flex items-center justify-center text-white text-xl shadow">🌿</div>
+        <div>
+          <p class="font-bold text-base leading-tight" style="font-family:'Fredoka One',cursive; color:#EA580C;">Nature's Cafe</p>
+          <p class="text-xs text-orange-400 font-semibold leading-tight">& Restro, Narmadapuram</p>
+        </div>
+      </div>
+      <div class="hidden md:flex gap-7 text-sm font-semibold text-gray-600">
+        <a href="#services" class="hover:text-orange-500 transition">Services</a>
+        <a href="#about" class="hover:text-orange-500 transition">About Us</a>
+        <a href="#testimonials" class="hover:text-orange-500 transition">Reviews</a>
+        <a href="#contact" class="hover:text-orange-500 transition">Contact</a>
+      </div>
+      <a href="tel:08770817214" class="btn-primary px-5 py-2.5 rounded-full text-sm font-bold shadow-lg">📞 Call Us!</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="py-20 px-6 relative overflow-hidden" style="background: linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 60%, #FEF3C7 100%);">
+    <!-- decorative circles -->
+    <div class="absolute top-10 right-10 w-64 h-64 rounded-full opacity-30" style="background:radial-gradient(circle, #FCD34D, transparent);"></div>
+    <div class="absolute bottom-0 left-0 w-48 h-48 rounded-full opacity-20" style="background:radial-gradient(circle, #FB923C, transparent);"></div>
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+      <div>
+        <span class="badge mb-4 inline-block">🌞 Open 24×7 Always!</span>
+        <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-5 text-gray-900 fu" style="font-family:'Fredoka One',cursive; color:#1C0A00; letter-spacing:-0.5px;">
+          Taste the <span class="orange">Warmth</span> of<br/>Real Indian Food!
+        </h1>
+        <p class="text-gray-600 text-lg mb-8 max-w-md fu d1">From crispy dosas to buttery rotis — we cook with heart. Your favorite neighborhood café that never sleeps, right here in Narmadapuram.</p>
+        <div class="flex flex-wrap gap-4 fu d2">
+          <a href="tel:08770817214" class="btn-primary px-7 py-3.5 rounded-full font-bold text-base shadow-xl">📞 Call Now!</a>
+          <a href="#contact" class="btn-secondary px-7 py-3.5 rounded-full font-bold text-base">🗓️ Book a Table</a>
+        </div>
+        <!-- fun tags -->
+        <div class="flex flex-wrap gap-3 mt-8 fu d3">
+          <span class="sticker text-sm font-bold">🍛 South Indian</span>
+          <span class="sticker text-sm font-bold">🛏️ Rooms</span>
+          <span class="sticker text-sm font-bold">🚗 Free Parking</span>
+          <span class="sticker text-sm font-bold">🌱 Veg Friendly</span>
+        </div>
+      </div>
+      <div class="relative fu d2">
+        <div class="absolute inset-0 bg-orange-200 rounded-[3rem] rotate-3"></div>
+        <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=700&q=80" alt="Colorful Indian food spread dosa chutney sambar" class="relative rounded-[3rem] shadow-2xl w-full h-[420px] object-cover"/>
+        <div class="absolute -bottom-6 -left-6 sticker wobble">
+          <p class="text-2xl font-bold orange" style="font-family:'Fredoka One',cursive;">24×7</p>
+          <p class="text-xs font-bold text-orange-500">We Never Close! 🎉</p>
+        </div>
+        <div class="absolute -top-4 -right-4 w-20 h-20 bg-yellow-400 rounded-full flex flex-col items-center justify-center text-center shadow-lg float">
+          <p class="text-2xl">⭐</p>
+          <p class="text-xs font-bold">5 Star</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <span class="badge text-sm">Our Services</span>
+        <h2 class="text-4xl font-bold mt-3 text-gray-900" style="font-family:'Fredoka One',cursive;">Everything Under One Roof</h2>
+        <p class="text-gray-500 mt-3">Good food, cozy stay, easy booking — that's the Nature's Cafe promise!</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card-warm rounded-3xl overflow-hidden">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1630409351241-e90e7c3b44a2?w=600&q=80" alt="South Indian dosa platter with chutney" class="w-full h-52 object-cover"/>
+            <div class="absolute top-3 left-3 bg-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full">🍽️ Food</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 orange" style="font-family:'Fredoka One',cursive;">Delicious Indian Food</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">We serve the best South Indian staples — dosa, idli, uttapam, vada — plus all your North Indian favorites. Something for everyone, pure vegetarian options too!</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="bg-orange-50 text-orange-600 text-xs font-bold px-2 py-1 rounded-full">Breakfast</span>
+              <span class="bg-orange-50 text-orange-600 text-xs font-bold px-2 py-1 rounded-full">Lunch</span>
+              <span class="bg-orange-50 text-orange-600 text-xs font-bold px-2 py-1 rounded-full">Dinner</span>
+              <span class="bg-orange-50 text-orange-600 text-xs font-bold px-2 py-1 rounded-full">All You Can Eat</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-warm rounded-3xl overflow-hidden">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&q=80" alt="Clean comfortable hotel room with warm lighting" class="w-full h-52 object-cover"/>
+            <div class="absolute top-3 left-3 bg-yellow-500 text-white text-xs font-bold px-3 py-1 rounded-full">🛏️ Stay</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 orange" style="font-family:'Fredoka One',cursive;">Comfortable Rooms</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Traveling through Narmadapuram? Stay with us! Our rooms are clean, cozy, and affordable — perfect for families, couples, and solo travelers passing through.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="bg-yellow-50 text-yellow-700 text-xs font-bold px-2 py-1 rounded-full">Affordable</span>
+              <span class="bg-yellow-50 text-yellow-700 text-xs font-bold px-2 py-1 rounded-full">Clean</span>
+              <span class="bg-yellow-50 text-yellow-700 text-xs font-bold px-2 py-1 rounded-full">Family Friendly</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-warm rounded-3xl overflow-hidden">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="Mobile phone online booking app" class="w-full h-52 object-cover"/>
+            <div class="absolute top-3 left-3 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full">📱 Book</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 orange" style="font-family:'Fredoka One',cursive;">Easy Online Booking</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Book your table or room in just seconds! WhatsApp us or use our simple booking form — we'll confirm right away. No waiting, no hassle.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="bg-green-50 text-green-700 text-xs font-bold px-2 py-1 rounded-full">WhatsApp</span>
+              <span class="bg-green-50 text-green-700 text-xs font-bold px-2 py-1 rounded-full">Instant Confirm</span>
+              <span class="bg-green-50 text-green-700 text-xs font-bold px-2 py-1 rounded-full">Table & Room</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-20 px-6 zigzag">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <span class="badge">Why Us? 🤔</span>
+        <h2 class="text-4xl font-bold mt-3" style="font-family:'Fredoka One',cursive; color:#1C0A00;">Because We Really Care!</h2>
+      </div>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="bg-white rounded-3xl p-6 text-center border-2 border-orange-100 hover:border-orange-400 transition hover:-translate-y-2 shadow-sm">
+          <div class="w-16 h-16 mx-auto bg-orange-100 rounded-full flex items-center justify-center text-3xl mb-4">⏰</div>
+          <h3 class="font-bold text-lg mb-2" style="font-family:'Fredoka One',cursive;">Open 24×7</h3>
+          <p class="text-gray-500 text-sm">Midnight craving? 5 AM breakfast? We're always here, always cooking!</p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 text-center border-2 border-orange-100 hover:border-orange-400 transition hover:-translate-y-2 shadow-sm">
+          <div class="w-16 h-16 mx-auto bg-yellow-100 rounded-full flex items-center justify-center text-3xl mb-4">🌿</div>
+          <h3 class="font-bold text-lg mb-2" style="font-family:'Fredoka One',cursive;">Fresh & Natural</h3>
+          <p class="text-gray-500 text-sm">Every dish made fresh, every time. No shortcuts, just real flavors!</p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 text-center border-2 border-orange-100 hover:border-orange-400 transition hover:-translate-y-2 shadow-sm">
+          <div class="w-16 h-16 mx-auto bg-green-100 rounded-full flex items-center justify-center text-3xl mb-4">💸</div>
+          <h3 class="font-bold text-lg mb-2" style="font-family:'Fredoka One',cursive;">Affordable Prices</h3>
+          <p class="text-gray-500 text-sm">Great taste at prices everyone can enjoy. Families love us!</p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 text-center border-2 border-orange-100 hover:border-orange-400 transition hover:-translate-y-2 shadow-sm">
+          <div class="w-16 h-16 mx-auto bg-blue-100 rounded-full flex items-center justify-center text-3xl mb-4">🅿️</div>
+          <h3 class="font-bold text-lg mb-2" style="font-family:'Fredoka One',cursive;">Free Parking</h3>
+          <p class="text-gray-500 text-sm">Plenty of space for your vehicle — come as a family or a group!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+      <div>
+        <span class="badge text-sm">Our Story 🌿</span>
+        <h2 class="text-4xl font-bold mt-3 mb-5" style="font-family:'Fredoka One',cursive; color:#1C0A00;">Your Home Away From Home in Narmadapuram</h2>
+        <p class="text-gray-600 mb-4 leading-relaxed">Nature's Cafe & Restro is the beloved dining spot of Narmadapuram, sitting right on Itarsi Road near Pahadiya Road. We started with a simple dream — to serve delicious, honest food that reminds you of home.</p>
+        <p class="text-gray-600 mb-6 leading-relaxed">From university students looking for a quick bite to families celebrating birthdays, from solo travelers needing a warm meal to couples seeking a romantic dinner — everyone finds their place at Nature's Cafe!</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="flex items-center gap-2 text-sm font-semibold text-orange-700 bg-orange-50 rounded-2xl p-3"><span>🍜</span> Dine-in & Delivery</div>
+          <div class="flex items-center gap-2 text-sm font-semibold text-orange-700 bg-orange-50 rounded-2xl p-3"><span>🎂</span> Good for Birthdays</div>
+          <div class="flex items-center gap-2 text-sm font-semibold text-orange-700 bg-orange-50 rounded-2xl p-3"><span>👨‍👩‍👧</span> Great for Kids</div>
+          <div class="flex items-center gap-2 text-sm font-semibold text-orange-700 bg-orange-50 rounded-2xl p-3"><span>🌙</span> Late Night Food</div>
+          <div class="flex items-center gap-2 text-sm font-semibold text-orange-700 bg-orange-50 rounded-2xl p-3"><span>💳</span> Cards & UPI Accepted</span></div>
+          <div class="flex items-center gap-2 text-sm font-semibold text-orange-700 bg-orange-50 rounded-2xl p-3"><span>🌱</span> Vegetarian Friendly</div>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipOYTdQFT3bX7kP4OsSgfwHi6-g5MiM3_RIdFFIF=w408-h408-k-no" alt="Nature's Cafe actual restaurant photo" class="rounded-3xl w-full h-52 object-cover shadow-md border-2 border-orange-100"/>
+        <img src="https://lh3.googleusercontent.com/p/AF1QipMFty7uABd2IKRiWfDgKXppMVqRW5rfIISYrCni=w203-h270-k-no" alt="Nature's Cafe food and decor" class="rounded-3xl w-full h-52 object-cover shadow-md border-2 border-orange-100 mt-8"/>
+        <img src="https://lh3.googleusercontent.com/p/AF1QipOz5EAnntmx0nOcrVJUDcjtAjZS0rPNeBVg_EvC=w203-h270-k-no" alt="Nature's Cafe fresh food items" class="rounded-3xl w-full h-52 object-cover shadow-md border-2 border-orange-100 -mt-4"/>
+        <div class="bg-orange-500 rounded-3xl flex flex-col items-center justify-center text-white text-center p-6 shadow-md">
+          <p class="text-5xl font-bold" style="font-family:'Fredoka One',cursive;">24×7</p>
+          <p class="text-orange-100 text-sm font-semibold mt-1">We Never Close!</p>
+          <p class="text-2xl mt-2">🎉</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="py-20 px-6 bg-warm" style="background:#FFF7ED;">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <span class="badge">Happy Guests ❤️</span>
+        <h2 class="text-4xl font-bold mt-3" style="font-family:'Fredoka One',cursive; color:#1C0A00;">People Love Us!</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card-warm rounded-3xl p-7">
+          <div class="flex gap-1 text-yellow-400 text-xl mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-5 leading-relaxed">"OMG the masala dosa here is INCREDIBLE! Been coming every week. The staff is super friendly and it's always so clean. Best café in Narmadapuram by far! 🙌"</p>
+          <div class="flex items-center gap-3 border-t-2 border-orange-100 pt-4">
+            <img src="https://api.dicebear.com/7.x/big-smile/svg?seed=Sunita&backgroundColor=ffecd0" class="w-12 h-12 rounded-full border-2 border-orange-300" alt="Sunita Gupta"/>
+            <div><p class="font-bold text-sm">Sunita Gupta</p><p class="text-xs text-gray-400">Local Family</p></div>
+          </div>
+        </div>
+        <div class="card-warm rounded-3xl p-7">
+          <div class="flex gap-1 text-yellow-400 text-xl mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-5 leading-relaxed">"I was traveling and stopped here for the night. The room was spotless and comfortable, and breakfast the next morning was absolutely delicious. Will definitely stop here again!"</p>
+          <div class="flex items-center gap-3 border-t-2 border-orange-100 pt-4">
+            <img src="https://api.dicebear.com/7.x/big-smile/svg?seed=Rajan&backgroundColor=ffd0b5" class="w-12 h-12 rounded-full border-2 border-orange-300" alt="Rajan Mehta"/>
+            <div><p class="font-bold text-sm">Rajan Mehta</p><p class="text-xs text-gray-400">Traveller, Gujarat</p></div>
+          </div>
+        </div>
+        <div class="card-warm rounded-3xl p-7">
+          <div class="flex gap-1 text-yellow-400 text-xl mb-4">★★★★☆</div>
+          <p class="text-gray-600 mb-5 leading-relaxed">"We celebrated my son's birthday here and it was perfect! They were so accommodating for the kids. The food was fresh, portions generous, and the coffee? Chef's kiss! ☕"</p>
+          <div class="flex items-center gap-3 border-t-2 border-orange-100 pt-4">
+            <img src="https://api.dicebear.com/7.x/big-smile/svg?seed=Ananya&backgroundColor=ffe0c0" class="w-12 h-12 rounded-full border-2 border-orange-300" alt="Ananya Srivastava"/>
+            <div><p class="font-bold text-sm">Ananya Srivastava</p><p class="text-xs text-gray-400">Narmadapuram Resident</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-6" style="background: linear-gradient(135deg, #EA580C, #F59E0B);">
+    <div class="max-w-3xl mx-auto text-center text-white">
+      <div class="text-5xl mb-4">🍛</div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4" style="font-family:'Fredoka One',cursive;">Hungry? Come on Over!</h2>
+      <p class="text-orange-100 mb-8 text-lg">Whether it's 2 PM or 2 AM — your table is waiting. Book now or just walk in!</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="tel:08770817214" class="bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-base hover:bg-orange-50 transition shadow-xl">📞 Call: 08770817214</a>
+        <a href="https://wa.me/918770817214" class="bg-green-500 text-white px-8 py-4 rounded-full font-bold text-base hover:bg-green-600 transition shadow-xl">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+      <div>
+        <span class="badge">Find Us 📍</span>
+        <h2 class="text-4xl font-bold mt-3 mb-6" style="font-family:'Fredoka One',cursive; color:#1C0A00;">Come Visit Us!</h2>
+        <div class="space-y-4 mb-8">
+          <div class="flex items-start gap-4 bg-orange-50 rounded-2xl p-4 border-2 border-orange-100"><span class="text-2xl">📍</span><div><p class="font-bold text-orange-600">Our Address</p><p class="text-sm text-gray-600 mt-1">PPJP+W4F Itarsi Road, Pahadiya Rd, in front of badi, Narmadapuram, Madhya Pradesh 461001</p></div></div>
+          <div class="flex items-center gap-4 bg-orange-50 rounded-2xl p-4 border-2 border-orange-100"><span class="text-2xl">📞</span><div><p class="font-bold text-orange-600">Call / WhatsApp</p><p class="text-sm text-gray-600 mt-1">08770817214</p></div></div>
+          <div class="flex items-center gap-4 bg-orange-50 rounded-2xl p-4 border-2 border-orange-100"><span class="text-2xl">⏰</span><div><p class="font-bold text-orange-600">We're Open!</p><p class="text-sm text-gray-600 mt-1">24 Hours × 7 Days — No holidays, no breaks!</p></div></div>
+        </div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.8!2d77.7353125!3d22.7323125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397dcf4583013619%3A0xd002f5e607987447!2sNATURE%E2%80%99S%20CAFE%20%26%20RESTRO!5e0!3m2!1sen!2sin!4v1" class="w-full h-52 rounded-2xl border-0 shadow-md border-2 border-orange-100" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="bg-orange-50 rounded-3xl p-8 border-2 border-orange-200">
+        <h3 class="text-2xl font-bold mb-2 orange" style="font-family:'Fredoka One',cursive;">Book a Table! 🗓️</h3>
+        <p class="text-gray-500 text-sm mb-6">Fill this form and we'll confirm in minutes!</p>
+        <form class="space-y-4">
+          <input type="text" placeholder="Your Name 😊" class="w-full rounded-xl px-4 py-3 text-sm border-2 focus:border-orange-500 transition"/>
+          <input type="tel" placeholder="Your Phone Number 📞" class="w-full rounded-xl px-4 py-3 text-sm border-2 focus:border-orange-500 transition"/>
+          <input type="date" class="w-full rounded-xl px-4 py-3 text-sm border-2 focus:border-orange-500 transition"/>
+          <select class="w-full rounded-xl px-4 py-3 text-sm border-2 focus:border-orange-500">
+            <option value="">What are you booking? 🍽️</option>
+            <option>Table for Dining</option>
+            <option>Room for Stay</option>
+            <option>Catering / Event</option>
+          </select>
+          <textarea rows="3" placeholder="Any special requests? (vegetarian, birthday, etc.) 🎂" class="w-full rounded-xl px-4 py-3 text-sm border-2 focus:border-orange-500 transition resize-none"></textarea>
+          <button type="submit" class="w-full btn-primary py-4 rounded-xl font-bold text-base shadow-lg">🎉 Send My Booking!</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 px-6" style="background:#1C0A00;">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 rounded-full bg-orange-500 flex items-center justify-center text-white text-xl">🌿</div>
+        <span class="text-white font-bold text-lg" style="font-family:'Fredoka One',cursive;">Nature's Cafe & Restro</span>
+      </div>
+      <p class="text-orange-300 text-sm text-center">PPJP+W4F, Itarsi Road, Narmadapuram, MP 461001</p>
+      <p class="text-orange-400 text-sm">© 2025 Nature's Cafe. Made with ❤️</p>
+    </div>
+  </footer>
+
+</body>
+</html>
